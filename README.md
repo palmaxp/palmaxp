@@ -29,7 +29,7 @@ Engenheiro Full Stack em Itajaí (SC), trabalhando 100% remoto. Há mais de 5 an
 
 ## Projetos pessoais
 
-**[Active Immersion](https://palmaxp.github.io/active-immersion-site/)** · Extensão de navegador (Chrome e Firefox) que transforma a navegação do dia a dia em imersão em inglês.
+**[English Subtitles for YouTube](https://palmaxp.github.io/active-immersion-site/)** · Extensão para Chrome e Firefox que mostra legendas em inglês e português no YouTube e nos Shorts, salva palavras com um clique para revisar e tem um modo que deixa só vídeos em inglês.
 
 > Boa parte do que construo vive em repositórios privados de empresas, por isso o portfólio público é enxuto. Os resultados acima vêm de métricas de produto reais.
 
